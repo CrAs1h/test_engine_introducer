@@ -17,6 +17,43 @@ Python接口自动化：Python + PyTest + Allure + YAML模板 + PyMysql + Reques
 测试用例管理平台接口：Flask + SqlAlchemy + Mysql
 测试用例管理平台：Vue.js + ElementPlus
 ```
+## 管理平台功能介绍
+```
+由于如果是单纯的填写测试模板进行接口测试，工作可能有点繁琐，所以讲测试模板进行可视化的编辑，提高工作效率；再者标签功能可以快速定位本次业务的改动涉及到的接口与用例；
+```
+### 功能框架
+
+```text
+├── 登录                                   
+├── 首页                                  
+├── 接口管理                              
+│   ├── 接口管理                            // 用于管理所有服务的接口
+│   └── 接口配置                            // 如通用的接口环境配置
+├── 用例管理                                 
+│   └── 用例模板                            // 将YAML 的配置文件进行可视化管理
+├── 接口管理                                // 用于管理所有服务的接口
+│   ├── 接口管理                            // 公共配置(环境配置、数据库配置、通知等)
+│   └── 接口配置                            // 环境路径存放区域
+├── 模拟请求测试                            // 用于管理所有服务的接口
+│   ├── 模拟接口管理                        // 配置MOCK测试接口
+│   └── 模拟请求记录                        // MOCK测试接口的请求记录
+├── 接口管理                                // 用于管理所有服务的接口
+│   ├── 接口管理                            // 公共配置(环境配置、数据库配置、通知等)
+│   └── 接口配置                            // 环境路径存放区域
+├── 全局配置                                // 用于管理所有服务的接口
+│   ├── 标签管理                            // 用语快速定位测试用例设计的接口
+│   └── 服务管理                            // 用于区分接口所属服务
+
+```
+
+### 功能截图
+
+> ![avatar](./README/images/api.png)
+> ![avatar](./README/images/mock.png)
+> ![avatar](./README/images/mock_list.png)
+> ![avatar](./README/images/setting.png)
+
+
 
 ## Python运行环境
 
@@ -98,8 +135,9 @@ Python接口自动化：Python + PyTest + Allure + YAML模板 + PyMysql + Reques
 2. [测试用例模板介绍 - 用例基础配置](./README/case_template/case_id.md)
 3. [测试用例模板介绍 - 用例的依赖](./README/case_template/case_dependence.md)
 4. [测试用例模板介绍 - 用例的断言](./README/case_template/case_assert.md)
-5. [测试用例支持方法字典表](./README/Founction.md)
-6. [测试用例缓存介绍](./README/Cache.md)
+5. [测试用例模板介绍 - 清理测试数据](./README/case_template/case_teardown.md)
+6. [测试用例支持方法字典表](./README/Founction.md)
+7. [测试用例缓存介绍](./README/Cache.md)
 
 ## 其他介绍
 
