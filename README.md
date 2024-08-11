@@ -1,18 +1,23 @@
 # TEST ENGINE
 
 ---
+
 ## 框架介绍
+
 ```
 通过填写测试用例模板由测试框架根据模板自动生成测试代码，
 从而完成接口测试用例前置条件、接口依赖数据获取、接口请求、断言、测试用例后置处理等一系列操作
 让 0 代码基础的测试人员能够完成接口自动化的全过程
 ```
+
 ## 框架技术栈
+
 ```text
 Python接口自动化：Python + PyTest + Allure + YAML模板 + PyMysql + Requests
 测试用例管理平台接口：Flask + SqlAlchemy + Mysql
 测试用例管理平台：Vue.js + ElementPlus
 ```
+
 ## Python运行环境
 
 - Python < 3.9.x  `版本不匹配可能导致依赖不兼容`
@@ -54,6 +59,7 @@ Python接口自动化：Python + PyTest + Allure + YAML模板 + PyMysql + Reques
 ├── pytest.ini                              // PYTEST配置文件
 └── run.py                                  // 运行入口  
 ```
+
 ## 项目安装教程
 
 ### 系统环境安装
@@ -88,23 +94,15 @@ Python接口自动化：Python + PyTest + Allure + YAML模板 + PyMysql + Reques
 
 ## 基础功能用法
 
-1. [测试用例模板介绍](./README/CaseTemplate.md)
-2. [YAML语法介绍](https://blog.csdn.net/qq_39208536/article/details/101210786)
-3. [测试用例支持方法字典表](./README/Founction.md)
-4. [测试用例缓存介绍](./README/Cache.md)
-5. [配置文件介绍](./README/Setting.md)
-6. [待开发的功能](./README/ProjectTask.md)
+1. [测试用例模板介绍 - 通用配置](./README/case_template/case_common.md)
+2. [测试用例模板介绍 - 用例基础配置](./README/case_template/case_id.md)
+3. [测试用例模板介绍 - 用例的依赖](./README/case_template/case_dependence.md)
+4. [测试用例模板介绍 - 用例的断言](./README/case_template/case_assert.md)
+5. [测试用例支持方法字典表](./README/Founction.md)
+6. [测试用例缓存介绍](./README/Cache.md)
 
-## Pytest 介绍
+## 其他介绍
 
 1. [Pytest基础介绍-1](https://geek-docs.com/python/python-pytest/t_lib_100_pytest_index.html)
 2. [Pytest基础介绍-2](https://zhuanlan.zhihu.com/p/645829263)
-
-
-
-
-
-## 参考文献及项目
-
-* [Python+pytest+allure+log+yaml+mysql+钉钉企微通知接口自动化框架](https://gitee.com/yu_xiao_qi/pytest-auto-api2/tree/master)
-* [pytest-yaml-yoyo](https://gitee.com/yoyoketang/pytest-yaml-yoyo)
+3. [YAML语法介绍](https://blog.csdn.net/qq_39208536/article/details/101210786)
