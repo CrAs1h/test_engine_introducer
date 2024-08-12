@@ -139,8 +139,3 @@ Python接口自动化：Python + PyTest + Allure + YAML模板 + PyMysql + Reques
 6. [测试用例支持方法字典表](./README/Founction.md)
 7. [测试用例缓存介绍](./README/Cache.md)
 
-## 其他介绍
-
-1. [Pytest基础介绍-1](https://geek-docs.com/python/python-pytest/t_lib_100_pytest_index.html)
-2. [Pytest基础介绍-2](https://zhuanlan.zhihu.com/p/645829263)
-3. [YAML语法介绍](https://blog.csdn.net/qq_39208536/article/details/101210786)
