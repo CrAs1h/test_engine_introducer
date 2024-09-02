@@ -48,6 +48,8 @@ Python接口自动化：Python + PyTest + Allure + YAML模板 + PyMysql + Reques
 
 ### 功能截图
 
+> ![avatar](./README/images/case_template_1.png)
+> ![avatar](./README/images/case_template_2.png)
 > ![avatar](./README/images/api.png)
 > ![avatar](./README/images/mock.png)
 > ![avatar](./README/images/mock_list.png)
